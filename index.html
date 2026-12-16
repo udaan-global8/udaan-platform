@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>UDAAN — Connect Without Language Barriers</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;color:#14213d;background:#f7faff;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 7%;background:white}
+.logo{font-size:27px;font-weight:800;color:#1675db;letter-spacing:2px}
+nav a{margin-left:22px;text-decoration:none;color:#34445b;font-weight:600}
+.hero{text-align:center;padding:85px 20px 65px;background:linear-gradient(135deg,#eaf4ff,#fff)}
+.tag{display:inline-block;padding:7px 15px;border-radius:30px;background:#dceeff;color:#1269c5;font-size:13px;font-weight:bold}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.12;margin:24px auto 18px;max-width:850px}
+h1 span{color:#1675db}
+.hero p{max-width:620px;margin:0 auto 28px;color:#607086;font-size:18px}
+.btn{display:inline-block;background:#1675db;color:white;padding:14px 25px;border-radius:10px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+section{padding:55px 7%;text-align:center}
+h2{font-size:32px;margin-bottom:12px}
+.sub{color:#6b7890;margin-bottom:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;text-align:left}
+.card{background:white;border:1px solid #e3ebf5;border-radius:16px;padding:25px}
+.card .emoji{font-size:32px}
+.card h3{margin:12px 0 7px}
+.card p{color:#69778d;font-size:15px}
+.demo{max-width:600px;margin:auto;background:white;border:1px solid #e3ebf5;padding:25px;border-radius:16px;text-align:left}
+.demo label{display:block;font-weight:bold;margin:12px 0 5px}
+.demo select,.demo textarea{width:100%;padding:12px;border:1px solid #ccd8e8;border-radius:9px;font:inherit}
+.demo textarea{min-height:90px;resize:vertical}
+#message{margin-top:14px;color:#1675db;font-weight:bold}
+footer{text-align:center;background:#102747;color:white;padding:30px 15px}
+footer p{color:#c6d6e9;font-size:14px}
+@media(max-width:600px){header{padding:16px 5%}nav a{margin-left:10px;font-size:13px}.hero{padding-top:65px}section{padding:45px 5%}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">UDAAN</div>
+<nav><a href="#features">Features</a><a href="#demo">Translation</a></nav>
+</header>
+<main>
+<div class="hero">
+<div class="tag">A WORLD WITHOUT LANGUAGE BARRIERS</div>
+<h1>Speak Your Language.<br><span>Connect With Everyone.</span></h1>
+<p>Bringing people, cultures and businesses closer together through the power of communication.</p>
+<a class="btn" href="#demo">Explore UDAAN</a>
+</div>
+<section id="features">
+<h2>One Platform. A World of Possibilities.</h2>
+<p class="sub">Our vision for a more connected world.</p>
+<div class="cards">
+<div class="card"><div class="emoji">🌍</div><h3>Global Translation</h3><p>Communicate across languages with our planned translation technology.</p></div>
+<div class="card"><div class="emoji">💬</div><h3>Smart Messaging</h3><p>Chat with people around the world in your preferred language.</p></div>
+<div class="card"><div class="emoji">🎙️</div><h3>Voice & Video Calls</h3><p>Our vision is to bring people closer through live communication.</p></div>
+<div class="card"><div class="emoji">🤝</div><h3>Global Connections</h3><p>Meet people, build friendships and connect with businesses worldwide.</p></div>
+</div>
+</section>
+<section id="demo">
+<h2>Translation Preview</h2>
+<p class="sub">A preview of the UDAAN experience. Live translation is not connected yet.</p>
+<div class="demo">
+<label for="language">Choose a language</label>
+<select id="language"><option>English</option><option>বাংলা (Bengali)</option><option>हिन्दी (Hindi)</option><option>Español (Spanish)</option><option>Français (French)</option></select>
+<label for="words">Your message</label>
+<textarea id="words" placeholder="Type a message here..."></textarea>
+<button class="btn" style="margin-top:14px" onclick="preview()">Try Preview</button>
+<p id="message">Your communication journey starts here.</p>
+</div>
+</section>
+</main>
+<footer><div class="logo" style="color:white">UDAAN</div><p>One World. One Language of Connection.</p><p>© 2026 UDAAN. A global communication vision.</p></footer>
+<script>
+function preview(){
+const text=document.getElementById('words').value.trim();
+const lang=document.getElementById('language').value;
+document.getElementById('message').textContent=text ? 'Preview ready. Selected language: '+lang+'. Real translation will be added in a future version.' : 'Please type a message first.';
+}
+</script>
+</body>
+  </html>
